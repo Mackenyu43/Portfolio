@@ -17,6 +17,7 @@
 }
 
 html {
+    scroll-padding-top: 120px;
     scroll-behavior: smooth;
 }
 
